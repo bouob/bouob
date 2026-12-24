@@ -53,9 +53,8 @@ Install via the marketplace: `/plugin marketplace add bouob/claude-plugins`
 | [agent-harness](https://github.com/bouob/agent-harness) | Planner → Generator → Evaluator multi-agent sprints & model routing | <img src="https://img.shields.io/github/v/release/bouob/agent-harness?style=flat-square&labelColor=0a0a0a&color=FF6B1A" /> |
 | [claude-statusline](https://github.com/bouob/claude-statusline) | Zero-dependency statusline — rainbow bar, 10 themes, rate-limit monitor | <img src="https://img.shields.io/github/v/release/bouob/claude-statusline?style=flat-square&labelColor=0a0a0a&color=FF6B1A" /> |
 | [coding-skills](https://github.com/bouob/coding-skills) | TDD, SOLID and structured multi-agent code review for TS / React / Python | <img src="https://img.shields.io/github/v/release/bouob/coding-skills?style=flat-square&labelColor=0a0a0a&color=FF6B1A" /> |
-| [gbrain-notion-sync](https://github.com/bouob/gbrain-notion-sync) | Sync a Notion second brain with a local gbrain knowledge graph | <img src="https://img.shields.io/github/v/release/bouob/gbrain-notion-sync?style=flat-square&labelColor=0a0a0a&color=FF6B1A" /> |
 | [repo-vet](https://github.com/bouob/repo-vet) | Static security vetting of third-party repos before you install them | <img src="https://img.shields.io/github/v/release/bouob/repo-vet?style=flat-square&labelColor=0a0a0a&color=FF6B1A" /> |
-| [sysadmin-skills](https://github.com/bouob/sysadmin-skills) | ITIL 4 IT-ops skills — incident response, change management, status comms | <img src="https://img.shields.io/github/v/release/bouob/sysadmin-skills?style=flat-square&labelColor=0a0a0a&color=FF6B1A" /> |
+| [sysadmin-skills](https://github.com/bouob/sysadmin-skills) | ITIL v5-aligned IT-ops skills — incident response, change management, status comms | <img src="https://img.shields.io/github/v/release/bouob/sysadmin-skills?style=flat-square&labelColor=0a0a0a&color=FF6B1A" /> |
 
 ---
 
